@@ -1,0 +1,29 @@
+Q: What are your working hours?
+A: We are available Monday to Friday, 9 AM to 6 PM IST.
+
+Q: How do I reset my password?
+A: Go to the login page and click "Forgot Password". Enter your email and follow the instructions sent to your inbox.
+
+Q: What payment methods do you accept?
+A: We accept UPI, Credit/Debit Cards, Net Banking, and PayPal.
+
+Q: How long does delivery take?
+A: Standard delivery takes 5-7 business days. Express delivery takes 1-2 days.
+
+Q: How do I contact support?
+A: You can email us at support@company.com or call 1800-XXX-XXXX.
+
+Q: Can I return a product?
+A: Yes, we have a 30-day return policy. The product must be unused and in original packaging.
+
+Q: What is your refund policy?
+A: Refunds are processed within 5-7 business days after we receive the returned item and verify its condition.
+
+Q: Do you offer international shipping?
+A: Currently, we ship to India only. We are expanding to other countries soon.
+
+Q: How can I track my order?
+A: You will receive a tracking link via email once your order is shipped. You can also check the status in your account.
+
+Q: Is there a warranty on products?
+A: Yes, most products come with a 1-year manufacturer's warranty covering defects.
